@@ -1,0 +1,24 @@
+{"request": "Create a new coupon for the summer sale.", "tool": "create_coupon"}
+{"request": "Cancel the meeting number 55.", "tool": "cancel_meeting"}
+{"request": "Export every invoice of November as csv.", "tool": "export_invoice"}
+{"request": "Approve the contract 812.", "tool": "approve_contract"}
+{"request": "Find supplier 4410.", "tool": "find_supplier"}
+{"request": "Send a reminder about payment 9001.", "tool": "remind_payment"}
+{"request": "Show all changes of product 77.", "tool": "history_product"}
+{"request": "Move the old report 12 to the archive.", "tool": "archive_report"}
+{"request": "Update the address of customer 310.", "tool": "update_customer"}
+{"request": "Count every return of last week.", "tool": "count_return"}
+{"request": "Create a ticket: the printer is broken.", "tool": "create_ticket"}
+{"request": "Cancel delivery 6120, the street is closed.", "tool": "cancel_delivery"}
+{"request": "We hired somebody. Please add Jana Roth to our staff.", "tool": "create_employee"}
+{"request": "Van number 7 has a new licence plate, please correct that.", "tool": "update_vehicle"}
+{"request": "Who touched bill 2231 before me, and what did they do to it?", "tool": "history_invoice"}
+{"request": "Nudge Mr. Kim, he still has not signed agreement 90.", "tool": "remind_contract"}
+{"request": "How many people bought something in May? I need the number of purchases.", "tool": "count_order"}
+{"request": "Give me everything clients wrote about our goods this year, with their stars, in one spreadsheet.", "tool": "export_review"}
+{"request": "Say yes to the voucher number 18, it was waiting for you.", "tool": "approve_coupon"}
+{"request": "The laptop with number 204 is ancient. Put it away with the old stuff, but don't delete it.", "tool": "archive_device"}
+{"request": "Call off our advertising push number 6.", "tool": "cancel_campaign"}
+{"request": "Look up the storage building with number 3.", "tool": "find_warehouse"}
+{"request": "We have a new firm that sells us glass. Put them in the system.", "tool": "create_supplier"}
+{"request": "I need a list of all money that came in from customers in June, as a pdf.", "tool": "export_payment"}

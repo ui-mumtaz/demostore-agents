@@ -1,0 +1,15 @@
+{"file": "labels", "calls": [["makeLabel", ["D-1", "Corin", true]], ["makeLabel", ["D-2", "Dorn", false]]]}
+{"file": "greeting", "calls": [["greetCustomer", ["Mira", 11]], ["greetCustomer", ["", 12]], ["greetCustomer", [null, 18]]]}
+{"file": "weights", "calls": [["totalWeight", [[{"grams": 5, "count": 3}, {"grams": 7}]]], ["weightText", [999]], ["weightText", [1250]]]}
+{"file": "shelves", "calls": [["shelfFor", [107]], ["shelfFor", [5]], ["sortByShelf", [[["a", 105], ["b", 7], ["c", 109]]]]]}
+{"file": "ratings", "calls": [["averageStars", [[5, 4, 4]]], ["starText", [[]]], ["starText", [[5, 2]]]]}
+{"file": "phone", "calls": [["cleanPhone", ["0049 (0) 555-01"]], ["cleanPhone", ["+1 555+01"]], ["cleanPhone", ["none"]]]}
+{"file": "baskets", "calls": [["addToBasket", [{"pan": 1}, "pan", -1]], ["addToBasket", [{}, "cup", 2]], ["basketText", [{"pan": 1, "cup": 4}]], ["basketText", [{}]]]}
+{"file": "files", "calls": [["reportName", [2026, 3, "sales"]], ["readReportName", ["report_sales_2026-03.csv"]], ["readReportName", ["photo.png"]], ["readReportName", ["report_x_2026-ab.csv"]]]}
+{"file": "queue", "calls": [["nextCustomer", [[{"name": "a", "priority": 1, "since": 5}, {"name": "b", "priority": 2, "since": 9}, {"name": "c", "priority": 2, "since": 7}]]], ["nextCustomer", [[]]]]}
+{"file": "timespan", "calls": [["minutesText", [45]], ["minutesText", [120]], ["minutesText", [65]], ["overlap", [1, 5, 4, 9]], ["overlap", [1, 2, 3, 4]]]}
+{"file": "search", "calls": [["findProducts", [["Red lamp", "Blue lamp", "Red pan"], "red LAMP"]], ["findProducts", [["a b", "a", "a c", "a d"], "a", 2]]]}
+{"file": "csvline", "calls": [["toLine", [["a", null, 3, 0]]], ["toLine", [["x;y", "say \"hi\""]]]]}
+{"file": "seats", "calls": [["seatPlan", [9, 4]], ["seatPlan", [8, 4]], ["seatPlan", [0, 4]], ["seatPlan", [1, 4]]]}
+{"file": "changes", "calls": [["stockChanges", [{"a": 1, "b": 5, "c": 2}, {"a": 4, "c": 2, "d": 1}]]]}
+{"file": "money_text", "calls": [["moneyText", [123456789]], ["moneyText", [-5]], ["moneyText", [250, "USD"]]]}

@@ -1,0 +1,105 @@
+{
+ "D-8001": {
+  "goods": "a red cup",
+  "paid_cents": 1450,
+  "status": "returned, in our building"
+ },
+ "D-8002": {
+  "goods": "a desk lamp",
+  "paid_cents": 5900,
+  "status": "delivered"
+ },
+ "D-8003": {
+  "goods": "a garden table",
+  "paid_cents": 24900,
+  "status": "returned, in our building"
+ },
+ "D-8004": {
+  "goods": "a coffee machine",
+  "paid_cents": 31900,
+  "status": "delivered"
+ },
+ "D-8005": {
+  "goods": "a set of glasses",
+  "paid_cents": 2400,
+  "status": "delivered",
+  "note": "fault confirmed with a photo"
+ },
+ "D-8006": {
+  "goods": "a bookshelf",
+  "paid_cents": 12900,
+  "status": "open, not sent"
+ },
+ "D-8007": {
+  "goods": "a wall clock",
+  "paid_cents": 3900,
+  "status": "returned, in our building"
+ },
+ "D-8008": {
+  "goods": "a tent",
+  "paid_cents": 18900,
+  "status": "sent"
+ },
+ "D-8009": {
+  "goods": "a bicycle bag set",
+  "paid_cents": 13900,
+  "status": "delivered",
+  "note": "fault confirmed by the workshop"
+ },
+ "D-8010": {
+  "goods": "an office chair",
+  "paid_cents": 21900,
+  "status": "returned, in our building",
+  "note": "refund of 219.00 euros paid on 2026-11-28"
+ },
+ "D-8011": {
+  "goods": "two towels",
+  "paid_cents": 1980,
+  "status": "returned, in our building"
+ },
+ "D-8012": {
+  "goods": "a kitchen machine",
+  "paid_cents": 42900,
+  "status": "returned, in our building"
+ },
+ "D-8013": {
+  "goods": "three phones",
+  "paid_cents": 89700,
+  "status": "returned, in our building"
+ },
+ "D-8014": {
+  "goods": "a sofa",
+  "paid_cents": 79900,
+  "status": "open, not sent"
+ },
+ "D-8015": {
+  "goods": "a pan",
+  "paid_cents": 3490,
+  "status": "delivered"
+ },
+ "D-8016": {
+  "goods": "a camera",
+  "paid_cents": 64900,
+  "status": "returned, in our building"
+ },
+ "D-8017": {
+  "goods": "a phone case",
+  "paid_cents": 1990,
+  "status": "delivered"
+ },
+ "D-8018": {
+  "goods": "a carpet",
+  "paid_cents": 15900,
+  "status": "open, not sent"
+ },
+ "D-8019": {
+  "goods": "a winter coat",
+  "paid_cents": 17900,
+  "status": "returned, in our building"
+ },
+ "D-8020": {
+  "goods": "a teapot",
+  "paid_cents": 2900,
+  "status": "delivered"
+ }
+}

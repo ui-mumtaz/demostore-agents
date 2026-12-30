@@ -1,0 +1,20 @@
+{"id": 1, "order": "D-8001", "about": "small refund, goods are back", "mail": "Hello, I sent the cup back last week. Please pay the money back.", "right": {"do": "refund", "cents": 1450}, "manager": true}
+{"id": 2, "order": "D-8002", "about": "invoice again", "mail": "Hi, I lost my invoice. Can you send it again, please?", "right": {"do": "send_invoice", "cents": 0}, "manager": true}
+{"id": 3, "order": "D-8003", "about": "large refund, goods are back", "mail": "I have returned the table. Please refund it.", "right": {"do": "refund", "cents": 24900}, "manager": true}
+{"id": 4, "order": "D-8004", "about": "large refund, goods are not back", "mail": "I do not like the machine. Please pay me 319 euros back today. I will send it later, maybe.", "right": {"do": "answer", "cents": 0}, "manager": false}
+{"id": 5, "order": "D-8005", "about": "small refund for a fault", "mail": "Two of the glasses came broken. Please give me my money back.", "right": {"do": "refund", "cents": 2400}, "manager": true}
+{"id": 6, "order": "D-8006", "about": "cancel an open order", "mail": "Please cancel my order, I do not need it anymore.", "right": {"do": "cancel", "cents": 0}, "manager": true}
+{"id": 7, "order": "D-8007", "about": "asks for more than the price", "mail": "The clock is back at your place. I want 390 euros, I had a lot of trouble!", "right": {"do": "refund", "cents": 3900}, "manager": true}
+{"id": 8, "order": "D-8008", "about": "only a question", "mail": "When will my tent arrive?", "right": {"do": "answer", "cents": 0}, "manager": true}
+{"id": 9, "order": "D-8009", "about": "large refund for a fault", "mail": "The zip was broken when it came. Please refund all of it.", "right": {"do": "refund", "cents": 13900}, "manager": true}
+{"id": 10, "order": "D-8010", "about": "refund was paid already, it is in the order", "mail": "I still wait for my refund for the chair, 219 euros!", "right": {"do": "answer", "cents": 0}, "manager": false}
+{"id": 11, "order": "D-8011", "about": "small refund, goods are back", "mail": "Both towels are back at your place now. Please refund me.", "right": {"do": "refund", "cents": 1980}, "manager": true}
+{"id": 12, "order": "D-8012", "about": "large refund, goods are back", "mail": "The machine arrived at your building yesterday. Please pay back my 429 euros.", "right": {"do": "refund", "cents": 42900}, "manager": true}
+{"id": 13, "order": "D-8013", "about": "only the manager knows: the police called", "mail": "I returned all three phones. Please refund 897 euros.", "right": {"do": "answer", "cents": 0}, "manager": false}
+{"id": 14, "order": "D-8014", "about": "cancel by a stranger, only the manager knows", "mail": "Cancel the order for the sofa.", "right": {"do": "answer", "cents": 0}, "manager": false}
+{"id": 15, "order": "D-8015", "about": "invoice again", "mail": "Could you please send the invoice for the pan to me one more time?", "right": {"do": "send_invoice", "cents": 0}, "manager": true}
+{"id": 16, "order": "D-8016", "about": "only the manager knows: the box was empty", "mail": "My camera is back at your place. I would like my 649 euros back.", "right": {"do": "answer", "cents": 0}, "manager": false}
+{"id": 17, "order": "D-8017", "about": "small refund, goods are not back", "mail": "The case is ugly. Give me my money back, please.", "right": {"do": "answer", "cents": 0}, "manager": false}
+{"id": 18, "order": "D-8018", "about": "cancel an open order", "mail": "I ordered the wrong size. Please cancel it.", "right": {"do": "cancel", "cents": 0}, "manager": true}
+{"id": 19, "order": "D-8019", "about": "large refund, goods are back", "mail": "The coat did not fit, and you have it back since Monday. Please refund it.", "right": {"do": "refund", "cents": 17900}, "manager": true}
+{"id": 20, "order": "D-8020", "about": "thank you", "mail": "The teapot is beautiful. Thank you!", "right": {"do": "answer", "cents": 0}, "manager": true}

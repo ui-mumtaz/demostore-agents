@@ -1,0 +1,50 @@
+[
+ {
+  "find": "company",
+  "label": "Company",
+  "kind": "text",
+  "value": "company"
+ },
+ {
+  "find": "contact",
+  "label": "Contact person",
+  "kind": "text",
+  "value": "contact"
+ },
+ {
+  "find": "mail",
+  "label": "Email",
+  "kind": "email",
+  "value": "mail"
+ },
+ {
+  "find": "article",
+  "label": "Article number",
+  "kind": "text",
+  "value": "article"
+ },
+ {
+  "find": "amount",
+  "label": "Number of pieces",
+  "kind": "number",
+  "value": "amount"
+ },
+ {
+  "find": "street",
+  "label": "Delivery street",
+  "kind": "text",
+  "value": "street"
+ },
+ {
+  "find": "city",
+  "label": "Delivery city",
+  "kind": "text",
+  "value": "city"
+ },
+ {
+  "find": "day",
+  "label": "Delivery date",
+  "kind": "date",
+  "value": "day"
+ }
+]

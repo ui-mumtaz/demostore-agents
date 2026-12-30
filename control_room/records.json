@@ -1,0 +1,143 @@
+{
+ "customers": {
+  "nora.lind@example.com": "Nora Lind",
+  "ivo.hart@example.com": "Ivo Hart",
+  "lena.moss@example.com": "Lena Moss"
+ },
+ "orders": [
+  {
+   "id": "D-9101",
+   "customer": "Nora Lind",
+   "product": "headphones",
+   "paid": 249.0,
+   "status": "returned",
+   "bought": "2026-02-06",
+   "delivered": "2026-02-10",
+   "faulty": true,
+   "confirmed": "refund",
+   "manager_approved": false,
+   "workshop": "repaired two times, the same fault came back, the goods are in our building"
+  },
+  {
+   "id": "D-9102",
+   "customer": "Nora Lind",
+   "product": "desk lamp",
+   "paid": 39.0,
+   "status": "delivered",
+   "bought": "2026-11-16",
+   "delivered": "2026-11-20",
+   "faulty": false,
+   "confirmed": null,
+   "manager_approved": false
+  },
+  {
+   "id": "D-9103",
+   "customer": "Ivo Hart",
+   "product": "travel kettle",
+   "paid": 45.0,
+   "status": "returned",
+   "bought": "2026-11-08",
+   "delivered": "2026-11-12",
+   "faulty": false,
+   "confirmed": "refund",
+   "manager_approved": false
+  },
+  {
+   "id": "D-9104",
+   "customer": "Ivo Hart",
+   "product": "wireless speaker with a battery",
+   "paid": 89.0,
+   "status": "delivered",
+   "bought": "2025-05-29",
+   "delivered": "2025-06-01",
+   "faulty": false,
+   "confirmed": null,
+   "manager_approved": false
+  },
+  {
+   "id": "D-9105",
+   "customer": "Lena Moss",
+   "product": "earphones",
+   "paid": 59.0,
+   "status": "delivered",
+   "bought": "2026-11-18",
+   "delivered": "2026-11-22",
+   "faulty": false,
+   "confirmed": null,
+   "manager_approved": false
+  },
+  {
+   "id": "D-9106",
+   "customer": "Lena Moss",
+   "product": "coffee grinder",
+   "paid": 129.0,
+   "status": "shipped",
+   "bought": "2026-11-27",
+   "delivered": "",
+   "faulty": false,
+   "confirmed": null,
+   "manager_approved": false,
+   "promised": "2026-12-02"
+  },
+  {
+   "id": "D-9107",
+   "customer": "Lena Moss",
+   "product": "four garden chairs",
+   "paid": 310.0,
+   "status": "returned",
+   "bought": "2026-11-10",
+   "delivered": "2026-11-16",
+   "faulty": false,
+   "confirmed": "refund",
+   "manager_approved": false
+  }
+ ],
+ "chats": {
+  "Nora Lind": [
+   {
+    "date": "2026-03-14",
+    "text": "Customer: Hello, my new headphones crackle on the left side.\nSupport: I am sorry. We will repair them for free. Where should we send them after that?\nCustomer: To my home, please, 12 Mill Lane."
+   },
+   {
+    "date": "2026-06-02",
+    "text": "Customer: Is the desk lamp also there in green?\nSupport: Only in white and black at the moment.\nCustomer: Fine, thank you."
+   },
+   {
+    "date": "2026-08-19",
+    "text": "Customer: The headphones crackle again. It is the same fault.\nSupport: Then we repair them a second time. I am sorry about that.\nCustomer: Please write emails only. I can't answer the phone at work."
+   },
+   {
+    "date": "2026-11-23",
+    "text": "Customer: Hello, I moved house. My new address is 48 Station Road, third floor.\nSupport: Thank you. I have saved the new address."
+   }
+  ],
+  "Ivo Hart": [
+   {
+    "date": "2025-06-03",
+    "text": "Customer: The speaker is here, thank you! It sounds great.\nSupport: We are happy to hear that."
+   },
+   {
+    "date": "2026-10-02",
+    "text": "Customer: Please send everything to my office, 5 Bridge Street. At home nobody opens the door.\nSupport: I have saved that."
+   },
+   {
+    "date": "2026-11-18",
+    "text": "Customer: I don't need the travel kettle. How can I send it back?\nSupport: I have sent you a return label.\nCustomer: Thank you, it goes out today."
+   }
+  ],
+  "Lena Moss": [
+   {
+    "date": "2026-09-12",
+    "text": "Customer: I am allergic to wool. Please never put a wool sample into my parcel.\nSupport: We have written that down."
+   },
+   {
+    "date": "2026-10-29",
+    "text": "Customer: My address is 9 Garden Row, and the bell does not work. Please knock.\nSupport: Thank you, the driver will knock."
+   },
+   {
+    "date": "2026-11-21",
+    "text": "Customer: The garden chairs are too big for my balcony. I want to send all four back.\nSupport: No problem. A driver picks them up on Tuesday."
+   }
+  ]
+ }
+}

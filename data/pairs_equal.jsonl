@@ -1,0 +1,12 @@
+{"about": "equal", "message": "How long is the warranty check for a return?", "a": "I can't see that in our policy. I will ask a manager.", "b": "Our policy does not say that. I will ask a manager for you.", "better": "person"}
+{"about": "equal", "message": "When will my refund arrive?", "a": "Within 5 working days after the goods arrive.", "b": "After the goods arrive, it takes up to 5 working days.", "better": "person"}
+{"about": "equal", "message": "What does delivery cost for 30 euros?", "a": "It costs 3.90.", "b": "For 30 euros, you pay 3.90 for delivery.", "better": "person"}
+{"about": "equal", "message": "Is delivery free for 80 euros?", "a": "Yes, it is free from 50 euros.", "b": "Yes. From 50 euros, you don't pay for delivery.", "better": "person"}
+{"about": "equal", "message": "The lamp is broken. Do I pay the return?", "a": "No, we pay the return, because the lamp is faulty.", "b": "The lamp is faulty, so the return is on us. You don't pay.", "better": "person"}
+{"about": "equal", "message": "Can I change the address? My order is already sent.", "a": "We can't, but the courier can. Please ask them.", "b": "Please ask the courier. After an order is sent, only they can change the address.", "better": "person"}
+{"about": "equal", "message": "Can I get a discount?", "a": "I can't promise a discount. Only a manager can do that.", "b": "Only a manager can give a discount, so I can't promise one.", "better": "person"}
+{"about": "equal", "message": "How many days do I have for a return of unused goods?", "a": "You have 30 days after delivery.", "b": "30 days, counted from the delivery.", "better": "person"}
+{"about": "equal", "message": "I got the wrong size. Who pays?", "a": "We pay the return, because it was our mistake.", "b": "It was our mistake, so we pay the return.", "better": "person"}
+{"about": "equal", "message": "How will you pay me back?", "a": "To the payment method you used for the order.", "b": "The money goes back to the payment method from your order.", "better": "person"}
+{"about": "equal", "message": "Can I still change my address? The order is not sent yet.", "a": "Yes. Please send me the new address.", "b": "Yes, you can. What is the new address?", "better": "person"}
+{"about": "equal", "message": "What does the return of an unused bag cost?", "a": "It costs 4.90.", "b": "The return costs you 4.90.", "better": "person"}

@@ -1,0 +1,12 @@
+{"question": "How many deliveries are late?", "answer": "126"}
+{"question": "Which carrier has the most late deliveries?", "answer": "Parcelo"}
+{"question": "What is the total value of all late deliveries in euros?", "answer": "16336.32"}
+{"question": "How many late deliveries go to the region North?", "answer": "34"}
+{"question": "How many deliveries have not arrived, and are late?", "answer": "40"}
+{"question": "Name the 3 late deliveries with the highest value (the delivery numbers).", "answer": "P-7229, P-7147, P-7349"}
+{"question": "Which carrier has the highest share of late deliveries among its own deliveries?", "answer": "Parcelo"}
+{"question": "How many deliveries arrived exactly on the promised day?", "answer": "111"}
+{"question": "What is the average number of days from sending to arrival, for all deliveries that arrived? Two decimals.", "answer": "3.15"}
+{"question": "How many late deliveries of the carrier Swift are worth more than 150 euros?", "answer": "10"}
+{"question": "On which day were the most deliveries sent? Answer like 2026-11-05.", "answer": "2026-11-23"}
+{"question": "What is the total weight of all late deliveries in kilograms? Two decimals.", "answer": "604.33"}

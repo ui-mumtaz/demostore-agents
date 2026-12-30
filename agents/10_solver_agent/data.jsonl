@@ -1,0 +1,16 @@
+{"question": "What does the cheapest plan look like if nothing changes?", "change": {"close": [], "capacity": [], "demand": [], "blocked": [], "cost": []}}
+{"question": "What happens if we close the warehouse West?", "change": {"close": ["West"], "capacity": [], "demand": [], "blocked": [], "cost": []}}
+{"question": "What happens if North closes for a week?", "change": {"close": ["North"], "capacity": [], "demand": [], "blocked": [], "cost": []}}
+{"question": "What if we shut down the warehouse in the East?", "change": {"close": ["East"], "capacity": [], "demand": [], "blocked": [], "cost": []}}
+{"question": "The warehouse South loses a hall and can send only 300 parcels a day.", "change": {"close": [], "capacity": [{"warehouse": "South", "parcels": 300}], "demand": [], "blocked": [], "cost": []}}
+{"question": "Corin orders 30 percent more in December.", "change": {"close": [], "capacity": [], "demand": [{"region": "Corin", "percent": 30}], "blocked": [], "cost": []}}
+{"question": "The bridge between North and Aldon is closed.", "change": {"close": [], "capacity": [], "demand": [], "blocked": [{"warehouse": "North", "region": "Aldon"}], "cost": []}}
+{"question": "The drivers in East become 20 percent more expensive.", "change": {"close": [], "capacity": [], "demand": [], "blocked": [], "cost": [{"warehouse": "East", "percent": 20}]}}
+{"question": "We close West, and at the same time North grows to 700 parcels a day.", "change": {"close": ["West"], "capacity": [{"warehouse": "North", "parcels": 700}], "demand": [], "blocked": [], "cost": []}}
+{"question": "Demand in Garth falls by 40 percent and in Holm it rises by 50 percent.", "change": {"close": [], "capacity": [], "demand": [{"region": "Garth", "percent": -40}, {"region": "Holm", "percent": 50}], "blocked": [], "cost": []}}
+{"question": "South cannot deliver to Garth and Corin because of a strike.", "change": {"close": [], "capacity": [], "demand": [], "blocked": [{"warehouse": "South", "region": "Garth"}, {"warehouse": "South", "region": "Corin"}], "cost": []}}
+{"question": "East gets a machine and can handle twice as many parcels.", "change": {"close": [], "capacity": [{"warehouse": "East", "parcels": 820}], "demand": [], "blocked": [], "cost": []}}
+{"question": "Demand in Aldon and Fenn doubles.", "change": {"close": [], "capacity": [], "demand": [{"region": "Aldon", "percent": 100}, {"region": "Fenn", "percent": 100}], "blocked": [], "cost": []}}
+{"question": "What if North and East close together?", "change": {"close": ["North", "East"], "capacity": [], "demand": [], "blocked": [], "cost": []}}
+{"question": "We close South, and West can only send 200 parcels a day.", "change": {"close": ["South"], "capacity": [{"warehouse": "West", "parcels": 200}], "demand": [], "blocked": [], "cost": []}}
+{"question": "No warehouse except West can reach Dorn, and West sends only 80 parcels a day.", "change": {"close": [], "capacity": [{"warehouse": "West", "parcels": 80}], "demand": [], "blocked": [{"warehouse": "North", "region": "Dorn"}, {"warehouse": "East", "region": "Dorn"}, {"warehouse": "South", "region": "Dorn"}], "cost": []}}

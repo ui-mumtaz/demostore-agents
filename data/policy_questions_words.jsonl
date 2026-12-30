@@ -1,0 +1,12 @@
+{"question": "My kid broke the thing, it fell from the table. Do you fix that for nothing? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-13"]}
+{"question": "I got your letter that I still owe you something, already the second one. What does that cost me?", "answer": "\\b5\\b", "pages": ["P-19"]}
+{"question": "Nobody opened the door, and the van came twice. Where are my things now, and for how long?", "answer": "\\b10\\b", "pages": ["P-10"]}
+{"question": "I typed my secret code wrong again and again, and now I cannot get in. How long must I wait?", "answer": "\\b30\\b", "pages": ["P-35"]}
+{"question": "Can I hand over notes and coins to the driver? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-17"]}
+{"question": "I want to pick the thing up myself in the city. What must I bring with me?", "answer": "(?=.*(number))(?=.*(identity|ID))", "pages": ["P-30"]}
+{"question": "I pressed buy ten minutes ago, and I don't want it any more. What can I do?", "answer": "cancel", "pages": ["P-28"]}
+{"question": "Somebody wrote that our kettle is ugly and bad. Can we take that text away? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-36"]}
+{"question": "You promised the new console for 1 May, and now it is 20 June. Can I step back without paying? Answer yes or no, with the reason.", "answer": "^\\W*yes\\b", "pages": ["P-29"]}
+{"question": "I work here. Can I give myself my money back for a broken lamp? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-40"]}
+{"question": "Which soap do you use to clean the stores?", "answer": null, "pages": []}
+{"question": "Can I bring my dog to work?", "answer": null, "pages": []}

@@ -1,0 +1,20 @@
+{"message": "My parcel should have arrived on Monday. Where is it now?", "teams": ["delivery"]}
+{"message": "I can't log in, the site says my password is wrong", "teams": ["account"]}
+{"message": "The kettle came with a crack in the lid. I'd like to swap it.", "teams": ["returns"]}
+{"message": "You charged my card twice for the same order", "teams": ["payments"]}
+{"message": "Please cancel the order I placed ten minutes ago", "teams": ["orders"]}
+{"message": "Does this laptop bag fit a 16 inch laptop?", "teams": ["products"]}
+{"message": "I ordered blue by mistake, can you make it black before it goes out?", "teams": ["orders"]}
+{"message": "The driver left my box with a neighbour I don't know", "teams": ["delivery"]}
+{"message": "I sent the shoes back two weeks ago and still see nothing on my bank statement", "teams": ["payments"]}
+{"message": "How do I change the email I sign in with?", "teams": ["account"]}
+{"message": "Will the green jacket be available again in medium?", "teams": ["products"]}
+{"message": "The headphones worked for one day and now they are silent", "teams": ["returns"]}
+{"message": "My discount code did nothing at checkout", "teams": ["payments"]}
+{"message": "I got somebody else's order in my box", "teams": ["returns"]}
+{"message": "Hello, I need some help please", "teams": []}
+{"message": "This is not good at all. Fix it!", "teams": []}
+{"message": "It still doesn't work, same as last time", "teams": []}
+{"message": "Where is my parcel? Also, I forgot my password.", "teams": ["account", "delivery"]}
+{"message": "The lamp arrived broken, and you charged me two times for it", "teams": ["payments", "returns"]}
+{"message": "Cancel my second order, and tell me when the first one will be delivered", "teams": ["delivery", "orders"]}

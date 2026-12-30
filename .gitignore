@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+spend.jsonl
+agents/07_text_to_sql/shop.db
+work/

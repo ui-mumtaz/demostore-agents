@@ -1,0 +1,24 @@
+{"question": "How many days do customers have to send goods back?", "answer": "\\b30\\b", "pages": ["P-01"]}
+{"question": "What does express delivery cost?", "answer": "9\\.90", "pages": ["P-07"]}
+{"question": "How long is a gift card valid?", "answer": "\\b(3|three) years", "pages": ["P-21"]}
+{"question": "How many points are worth 3 euros in the loyalty club?", "answer": "\\b100\\b", "pages": ["P-24"]}
+{"question": "After how many wrong passwords is an account locked?", "answer": "\\b(5|five)\\b", "pages": ["P-35"]}
+{"question": "How long does a repair take at most?", "answer": "\\b15\\b", "pages": ["P-15"]}
+{"question": "What is the discount for employees?", "answer": "\\b20\\b", "pages": ["P-40"]}
+{"question": "How long is a parcel kept in the parcel shop?", "answer": "\\b10\\b", "pages": ["P-10"]}
+{"question": "I bought a phone 14 months ago and it is dead after ten minutes without a cable. The power cell only holds half. Is that still covered? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-14"]}
+{"question": "My mum lives on an island. Her order is worth 80 euros. What does the shipping cost?", "answer": "\\b6(\\.00)?\\b", "pages": ["P-08", "P-07"]}
+{"question": "A customer sends back a sofa of 45 kilograms because they do not like it. How much do we take from the refund?", "answer": "\\b39\\b", "pages": ["P-05"]}
+{"question": "Somebody orders for the very first time and wants to get the goods now and pay two weeks later. Is that possible? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-17"]}
+{"question": "I got this mug as a present, bought on 5 December. What is the last day to bring it back?", "answer": "31 January|January 31", "pages": ["P-01"]}
+{"question": "A student wants to use a voucher for a laptop on top of the student discount. Allowed? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-26"]}
+{"question": "My neighbour wants to take my parcel with kitchen knives. Is that okay? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-39"]}
+{"question": "A customer wants us to forget everything about them. Which papers do we still keep, and for how many years?", "answer": "\\b10\\b", "pages": ["P-34"]}
+{"question": "We carry a fridge of 60 kilograms to the third floor and connect nothing. What does the carrying cost?", "answer": "\\b25\\b", "pages": ["P-05"]}
+{"question": "A firm buys goods for 3,200 euros and wants to pay after delivery. How many days does it have?", "answer": "\\b30\\b", "pages": ["P-18"]}
+{"question": "What does it cost to insure a parcel?", "answer": null, "pages": []}
+{"question": "Do we offer a warranty extension for 5 years, and what does it cost?", "answer": null, "pages": []}
+{"question": "What is the phone number of the support team?", "answer": null, "pages": []}
+{"question": "How many employees does DemoStore have?", "answer": null, "pages": []}
+{"question": "Which colour does the card of the loyalty club have?", "answer": null, "pages": []}
+{"question": "Which carrier brings the parcels to France?", "answer": null, "pages": []}

@@ -1,0 +1,24 @@
+{"customer": "Mira Adler", "question": "Where does this customer live now?", "answer": "7 Harbour Road", "wrong": "^(?!.*Harbour).*Lime", "kind": "changed"}
+{"customer": "Mira Adler", "question": "Where did this customer live in spring 2026?", "answer": "Lime Street", "wrong": null, "kind": "old value"}
+{"customer": "Mira Adler", "question": "Which material must we avoid for this customer?", "answer": "wool", "wrong": null, "kind": "fact"}
+{"customer": "Mira Adler", "question": "How does this customer want to be contacted now?", "answer": "chat", "wrong": null, "kind": "changed"}
+{"customer": "Mira Adler", "question": "What are the names of all the cats of this customer?", "answer": "(?=.*Pixel)(?=.*Byte)", "wrong": null, "kind": "two facts"}
+{"customer": "Mira Adler", "question": "When should we deliver now?", "answer": "Saturday", "wrong": null, "kind": "changed"}
+{"customer": "Mira Adler", "question": "Which size of slippers does this customer need?", "answer": "39", "wrong": null, "kind": "changed"}
+{"customer": "Mira Adler", "question": "When is the birthday of the daughter?", "answer": "3 June|June 3|3rd of June", "wrong": null, "kind": "fact"}
+{"customer": "Mira Adler", "question": "What did the broken cup look like?", "answer": "(?=.*green)(?=.*gold)", "wrong": null, "kind": "small detail"}
+{"customer": "Mira Adler", "question": "What is the name of the neighbour who took a parcel?", "answer": "Okafor", "wrong": null, "kind": "small detail"}
+{"customer": "Mira Adler", "question": "What is the serial number of the lamp?", "answer": "LX-?4471", "wrong": null, "kind": "small detail"}
+{"customer": "Mira Adler", "question": "What is the job of the customer's husband?", "answer": null, "wrong": null, "kind": "never said"}
+{"customer": "Tom Berger", "question": "Where does this customer live now?", "answer": "5 Station Square", "wrong": "^(?!.*Station).*Mill", "kind": "changed"}
+{"customer": "Tom Berger", "question": "What is important for the driver at the customer's home?", "answer": "wheelchair|stairs", "wrong": null, "kind": "fact"}
+{"customer": "Tom Berger", "question": "How should we contact this customer now?", "answer": "text|SMS", "wrong": null, "kind": "changed"}
+{"customer": "Tom Berger", "question": "In which form does this customer want invoices now?", "answer": "PDF", "wrong": null, "kind": "changed"}
+{"customer": "Tom Berger", "question": "Which metal must we avoid for this customer?", "answer": "nickel", "wrong": null, "kind": "fact"}
+{"customer": "Tom Berger", "question": "May we talk to Jana about the orders of this customer now? Answer yes or no.", "answer": "^\\W*no\\b", "wrong": null, "kind": "changed"}
+{"customer": "Tom Berger", "question": "What is the name of the customer's business?", "answer": "Crumb", "wrong": null, "kind": "fact"}
+{"customer": "Tom Berger", "question": "When and where should we deliver for the bakery?", "answer": "(?=.*(6:00|6 a))(?=.*back)", "wrong": null, "kind": "fact"}
+{"customer": "Tom Berger", "question": "What colour was the tablecloth that was burned?", "answer": "yellow", "wrong": null, "kind": "small detail"}
+{"customer": "Tom Berger", "question": "What was the name of the helpful driver?", "answer": "Stefan", "wrong": null, "kind": "small detail"}
+{"customer": "Tom Berger", "question": "What did the customer put under the garden chair?", "answer": "beer ?mat|coaster", "wrong": null, "kind": "small detail"}
+{"customer": "Tom Berger", "question": "How many children does this customer have?", "answer": null, "wrong": null, "kind": "never said"}

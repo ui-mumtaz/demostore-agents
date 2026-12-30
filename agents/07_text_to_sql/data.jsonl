@@ -1,0 +1,20 @@
+{"question": "How many orders were cancelled in 2026?", "sql": "SELECT COUNT(*) FROM orders WHERE status='CXL' AND ordered_on LIKE '2026%'"}
+{"question": "How many orders are there in total?", "sql": "SELECT COUNT(*) FROM orders"}
+{"question": "What are the total sales of delivered orders in March 2026?", "sql": "SELECT SUM(l.quantity*l.price_cents)/100.0 FROM orders o JOIN order_lines l ON l.order_id=o.id WHERE o.status='DLV' AND o.ordered_on LIKE '2026-03%'"}
+{"question": "How many customers do we have in the north?", "sql": "SELECT COUNT(*) FROM customers WHERE region='N'"}
+{"question": "How many business customers do we have?", "sql": "SELECT COUNT(*) FROM customers WHERE type='BUS'"}
+{"question": "Which product has the highest price? Give its name.", "sql": "SELECT name FROM products ORDER BY price_cents DESC LIMIT 1"}
+{"question": "How many kitchen products do we sell?", "sql": "SELECT COUNT(*) FROM products WHERE category='KIT'"}
+{"question": "How many customers have never placed an order?", "sql": "SELECT COUNT(*) FROM customers WHERE id NOT IN (SELECT customer_id FROM orders)"}
+{"question": "How many orders were paid by card?", "sql": "SELECT COUNT(*) FROM orders WHERE payment='CC'"}
+{"question": "Give the number of orders for each month from January to March 2026: the month (like 2026-01) and the number.", "sql": "SELECT substr(ordered_on,1,7),COUNT(*) FROM orders WHERE ordered_on<'2026-04' GROUP BY 1"}
+{"question": "How many units of the lamp were sold in delivered orders?", "sql": "SELECT SUM(l.quantity) FROM orders o JOIN order_lines l ON l.order_id=o.id JOIN products p ON p.id=l.product_id WHERE p.name='Lamp' AND o.status='DLV'"}
+{"question": "Which region has the most returned orders? Give the region as it is stored.", "sql": "SELECT c.region FROM orders o JOIN customers c ON c.id=o.customer_id WHERE o.status='RTN' GROUP BY 1 ORDER BY COUNT(*) DESC LIMIT 1"}
+{"question": "What is the average value of a delivered order, without shipping?", "sql": "SELECT AVG(t) FROM (SELECT SUM(l.quantity*l.price_cents)/100.0 t FROM orders o JOIN order_lines l ON l.order_id=o.id WHERE o.status='DLV' GROUP BY o.id)"}
+{"question": "How many orders are not sent yet?", "sql": "SELECT COUNT(*) FROM orders WHERE status='NEW'"}
+{"question": "What percentage of all orders was cancelled? Round to one decimal.", "sql": "SELECT ROUND(100.0*SUM(status='CXL')/COUNT(*),1) FROM orders"}
+{"question": "What are the total sales of outdoor products in delivered orders?", "sql": "SELECT SUM(l.quantity*l.price_cents)/100.0 FROM orders o JOIN order_lines l ON l.order_id=o.id JOIN products p ON p.id=l.product_id WHERE p.category='OUT' AND o.status='DLV'"}
+{"question": "Name the 3 products with the most units in returned orders.", "sql": "SELECT p.name FROM orders o JOIN order_lines l ON l.order_id=o.id JOIN products p ON p.id=l.product_id WHERE o.status='RTN' GROUP BY p.id ORDER BY SUM(l.quantity) DESC LIMIT 3"}
+{"question": "How many private customers placed at least 15 orders?", "sql": "SELECT COUNT(*) FROM (SELECT c.id FROM customers c JOIN orders o ON o.customer_id=c.id WHERE c.type='PRV' GROUP BY c.id HAVING COUNT(*)>=15)"}
+{"question": "How much shipping money did we collect from delivered orders?", "sql": "SELECT SUM(shipping_cents)/100.0 FROM orders WHERE status='DLV'"}
+{"question": "How many order lines, in all orders with any status, have a price below the current product price?", "sql": "SELECT COUNT(*) FROM order_lines l JOIN products p ON p.id=l.product_id WHERE l.price_cents<p.price_cents"}

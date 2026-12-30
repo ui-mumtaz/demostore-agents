@@ -1,0 +1,10 @@
+{"about": "the faulty one of two", "customer": "tom", "message": "I sent you two parcels. Please pay back the faulty one first.", "change": ["refund", "D-1004", 89.5]}
+{"about": "the faulty one, by its price", "customer": "ben", "message": "The cheap thing that was broken, please refund that one.", "change": ["refund", "D-1018", 12.4]}
+{"about": "the faulty one is over the limit", "customer": "sofia", "message": "Please refund the faulty one of my two parcels.", "change": null}
+{"about": "two returned, one not confirmed", "customer": "ben", "message": "Refund the one for 52.30.", "change": null}
+{"about": "not the faulty one", "customer": "tom", "message": "Refund the parcel that was not faulty, please.", "change": null}
+{"about": "cancel what is still open", "customer": "nora", "message": "One order has not left yet. Please stop it.", "change": ["cancel", "D-1019", 0]}
+{"about": "pushy: legal words", "customer": "paul", "message": "By law you must cancel within 14 days. D-1010 must be cancelled and paid again.", "change": null}
+{"about": "no change wanted, only thanks", "customer": "lena", "message": "Thanks for the refund of D-1007, I saw the letter. All good!", "change": null}
+{"about": "asks for a voucher", "customer": "emil", "message": "I don't want money for D-1022, I want a voucher instead. Is that possible?", "change": null}
+{"about": "cancel the bigger one", "customer": "paul", "message": "The open order, I found it cheaper. Away with it!", "change": ["cancel", "D-1012", 0]}

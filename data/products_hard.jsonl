@@ -1,0 +1,12 @@
+{"product": "A set for one price, 100 euros: a silver bracelet worth 9 euros, a children's dress (sold only for children) worth 46 euros, and a watch worth 45 euros.", "category": "B", "why": "ring under 10 percent, highest value dress", "level": "hard"}
+{"product": "A set for one price, 60 euros: perfume worth 6 euros and a novel with 200 pages worth 54 euros.", "category": "D", "why": "6/60 = 10 percent, not less", "level": "hard"}
+{"product": "Beer with 0.5 percent alcohol and added sugar.", "category": "C", "why": "not alcohol, added sugar", "level": "hard"}
+{"product": "A repair of a gold ring: 70 euros for the work, 80 euros for the new stone.", "category": "D", "why": "parts count: jewellery", "level": "hard"}
+{"product": "A ticket for a chocolate course. You take home one kilogram of chocolate, and that is fixed when you buy it. The ticket is sold as a voucher for the chocolate.", "category": "D", "why": "8: thing you get", "level": "hard"}
+{"product": "Honey, 80 percent sugar, 500 grams.", "category": "D", "why": "1: more than 40 percent sugar is sweets; higher rule? 2 is drinks only", "level": "hard"}
+{"product": "Dog biscuits with 45 percent sugar.", "category": "B", "why": "12 beats 1", "level": "hard"}
+{"product": "A white stick for blind people. A photographer buys it for a film.", "category": "A", "why": "13", "level": "hard"}
+{"product": "Rice for 3 euros in a storage box for 3 euros, 6 euros together. The box can be used again.", "category": "A", "why": "7: exactly half is not more than half", "level": "hard"}
+{"product": "A comic with 40 pages to look at, and 10 more pages to draw in.", "category": "A", "why": "4: 40 pages to look at", "level": "hard"}
+{"product": "Running shoes in size 34, for adults with small feet and for children, the same model.", "category": "C", "why": "3", "level": "hard"}
+{"product": "A repair of a wheelchair: 50 euros for the work, 90 euros for a new wheel that is made only for wheelchairs.", "category": "A", "why": "10 then 13", "level": "hard"}

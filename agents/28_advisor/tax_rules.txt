@@ -1,0 +1,22 @@
+TAX RULES OF NORLAND (an invented country, invented for this course)
+
+A. Zero tax: food for people, medicine, books, and things that are made only for disabled people.
+B. Low tax, 6 percent: plants, animal food, tickets, clothes and shoes for children, and repairs.
+C. Normal tax, 18 percent: everything that is in no other category.
+D. High tax, 30 percent: alcohol, tobacco, perfume, jewellery, and sweets.
+
+1. Sweets are goods with more than 40 percent sugar. Chocolate always counts as sweets, but baking chocolate counts as food.
+2. Drinks are food. A drink with more than 1.2 percent alcohol is alcohol. Drinks with added sugar are category C.
+3. Children means: made for persons under 12 years. If the same model is also sold for adults, it is not for children.
+4. A book has at least 32 pages with text or pictures to look at. Books to write or draw in are category C.
+5. Medicine needs a number of the health office. Vitamins and creams without this number are category C.
+6. Several goods for one price are a set. A set belongs to the category of the part with the highest value.
+   But if one part of the set is in category D, the whole set is in category D, except when this part is worth less than 10 percent of the set.
+7. Packaging does not count as a part, except when it can be used again and is worth more than half of the price.
+8. A voucher or ticket has the category of the thing you get for it. If this is not fixed when you buy it, it is category B.
+9. Jewellery is made of gold, silver or real stones and is worn on the body. Watches are never jewellery.
+10. A repair includes its new parts, if they are worth less than the work. Otherwise the category of the parts counts.
+11. Seeds and small trees are plants. Plants to eat, sold without roots, are food. Dried flowers and plastic plants are category C.
+12. Food for animals stays in category B, also if people could eat it. But food for people, bought for an animal, is still category A.
+13. Things for disabled people: it counts for whom the thing is made, not who buys it.
+14. If two rules fit, the rule with the higher number wins.

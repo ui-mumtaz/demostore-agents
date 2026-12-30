@@ -1,0 +1,20 @@
+{"message": "It has been nine days and my box is still not here", "teams": ["delivery"]}
+{"message": "Can the courier leave it with my neighbour tomorrow?", "teams": ["delivery"]}
+{"message": "I don't want the order from this morning any more, please stop it", "teams": ["orders"]}
+{"message": "Can I still change two mugs to four in the order I just made?", "teams": ["orders"]}
+{"message": "The glass was in pieces when I opened the box", "teams": ["returns"]}
+{"message": "These trousers are too long for me, how do I send them back?", "teams": ["returns"]}
+{"message": "The mixer stopped after three days", "teams": ["returns"]}
+{"message": "There are two identical payments to you on my statement", "teams": ["payments"]}
+{"message": "I need a bill with my company name on it", "teams": ["payments"]}
+{"message": "The voucher from your email is not accepted", "teams": ["payments"]}
+{"message": "The reset link for my password does not open", "teams": ["account"]}
+{"message": "Please remove all my data and close my profile", "teams": ["account"]}
+{"message": "Is the steel bottle also sold in one litre?", "teams": ["products"]}
+{"message": "Would this tent be big enough for four people?", "teams": ["products"]}
+{"message": "Nobody answers me. I am very unhappy with you", "teams": []}
+{"message": "Hi, I have a question", "teams": []}
+{"message": "Can someone please look at this for me?", "teams": []}
+{"message": "My parcel is late and I also need an invoice", "teams": ["delivery", "payments"]}
+{"message": "I want to return the boots. Do you have the brown ones in size 43?", "teams": ["products", "returns"]}
+{"message": "Please cancel my order and delete my account", "teams": ["account", "orders"]}

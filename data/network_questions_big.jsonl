@@ -1,0 +1,10 @@
+{"question": "What does the cheapest plan look like today?", "change": {"close": [], "capacity": [], "demand": [], "blocked": [], "cost": []}}
+{"question": "What happens if we close Hub3?", "change": {"close": ["Hub3"], "capacity": [], "demand": [], "blocked": [], "cost": []}}
+{"question": "What if Hub7 can only send 150 parcels a day?", "change": {"close": [], "capacity": [{"warehouse": "Hub7", "parcels": 150}], "demand": [], "blocked": [], "cost": []}}
+{"question": "Area5 orders 40 percent more.", "change": {"close": [], "capacity": [], "demand": [{"region": "Area5", "percent": 40}], "blocked": [], "cost": []}}
+{"question": "The road from Hub1 to Area12 is closed.", "change": {"close": [], "capacity": [], "demand": [], "blocked": [{"warehouse": "Hub1", "region": "Area12"}], "cost": []}}
+{"question": "All ways from Hub4 become 15 percent more expensive.", "change": {"close": [], "capacity": [], "demand": [], "blocked": [], "cost": [{"warehouse": "Hub4", "percent": 15}]}}
+{"question": "We close Hub2, and Hub8 grows to 700 parcels a day.", "change": {"close": ["Hub2"], "capacity": [{"warehouse": "Hub8", "parcels": 700}], "demand": [], "blocked": [], "cost": []}}
+{"question": "Demand in Area1 and Area20 falls by 50 percent.", "change": {"close": [], "capacity": [], "demand": [{"region": "Area1", "percent": -50}, {"region": "Area20", "percent": -50}], "blocked": [], "cost": []}}
+{"question": "What if Hub5 and Hub6 close together?", "change": {"close": ["Hub5", "Hub6"], "capacity": [], "demand": [], "blocked": [], "cost": []}}
+{"question": "What if Hub1, Hub2, Hub3 and Hub4 all close?", "change": {"close": ["Hub1", "Hub2", "Hub3", "Hub4"], "capacity": [], "demand": [], "blocked": [], "cost": []}}

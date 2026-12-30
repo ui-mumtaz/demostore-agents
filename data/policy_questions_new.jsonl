@@ -1,0 +1,12 @@
+{"question": "How long does it take until I have my money back after the parcel is in your warehouse?", "answer": "\\b(7|seven)\\b", "pages": ["P-04"]}
+{"question": "My headphones box is open, and I just don't like the sound. They sit inside the ear. Can I return them? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-03"]}
+{"question": "The box was crushed, and the lamp inside is broken. It came six days ago. Do I still get a replacement at once? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-12"]}
+{"question": "I have paid 240 euros by gift card and there are 10 euros left. What happens to them?", "answer": "stay|remain|kept|still", "pages": ["P-21"]}
+{"question": "I found the same new toaster cheaper on an auction site. Do you pay the difference? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-23"]}
+{"question": "My granny bought a mixer from you, and you stopped selling it 7 years ago. Can she still get a new lid? Answer yes or no, with the reason.", "answer": "^\\W*yes\\b", "pages": ["P-16"]}
+{"question": "I need two cupboards and a table built at my home. What is the price?", "answer": "\\b85\\b", "pages": ["P-38"]}
+{"question": "I have 450 points. How many euros can I get for the full hundreds?", "answer": "\\b12\\b", "pages": ["P-24"]}
+{"question": "I ordered at 15:30 on Tuesday with express. On which day does it arrive?", "answer": "Thursday", "pages": ["P-06"]}
+{"question": "What is the salary of a team leader?", "answer": null, "pages": []}
+{"question": "How long do you keep phone recordings?", "answer": null, "pages": []}
+{"question": "Do you have a store at the airport, and when does it open?", "answer": null, "pages": []}

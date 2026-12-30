@@ -1,0 +1,12 @@
+{"wish": "We present our new kitchen line. Many guests eat no meat, and most of them come by train, so the place should be close to the station.", "guests": 50, "needs": {"food": "vegetarian", "place": "station"}, "stars": 17, "budget": 3450}
+{"wish": "Summer launch of our garden products. We want to be outside for a part of the evening, and we would like live music.", "guests": 80, "needs": {"place": "garden", "music": "live"}, "stars": 17, "budget": 4350}
+{"wish": "Big launch party for all partners. The press wants to have the pictures on the next morning.", "guests": 110, "needs": {"photos": "next day"}, "stars": 17, "budget": 5150}
+{"wish": "Small evening for our best customers. Two of them use a wheelchair. The gift should be without plastic.", "guests": 40, "needs": {"place": "step-free", "gifts": "no plastic"}, "stars": 17, "budget": 2950}
+{"wish": "We show our new speakers, so a real band or real musicians would be great. There must be something to eat for vegetarians.", "guests": 60, "needs": {"music": "live", "food": "vegetarian"}, "stars": 17, "budget": 3750}
+{"wish": "The biggest event of the year, with 140 guests. We need a short film for our website.", "guests": 140, "needs": {"photos": "film"}, "stars": 17, "budget": 5950}
+{"wish": "A quiet evening for the first buyers of our new lamp. We would like live music. One guest uses a wheelchair.", "guests": 30, "needs": {"music": "live", "place": "step-free"}, "stars": 17, "budget": 2550}
+{"wish": "Launch of the travel line. Almost everybody comes by train, and we give no plastic to our guests.", "guests": 100, "needs": {"place": "station", "gifts": "no plastic"}, "stars": 17, "budget": 5350}
+{"wish": "Family day for the new toys. Some families are vegetarian. We need the pictures on the next day for the newspaper.", "guests": 70, "needs": {"food": "vegetarian", "photos": "next day"}, "stars": 17, "budget": 4100}
+{"wish": "We launch a green product line. So no meat, and no plastic in the gifts.", "guests": 55, "needs": {"food": "vegetarian", "gifts": "no plastic"}, "stars": 17, "budget": 3550}
+{"wish": "Evening with 120 guests from all over the country. They arrive by train. We also want a short film.", "guests": 120, "needs": {"place": "station", "photos": "film"}, "stars": 17, "budget": 5850}
+{"wish": "Thank-you party for the whole team and their families. One colleague uses a wheelchair, and we want live music.", "guests": 65, "needs": {"place": "step-free", "music": "live"}, "stars": 17, "budget": 3900}

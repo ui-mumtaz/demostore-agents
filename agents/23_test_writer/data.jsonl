@@ -1,0 +1,24 @@
+{"file": "parcel", "right": "weight = max(grams,", "wrong": "weight = min(grams,"}
+{"file": "parcel", "right": "weight <= 2_000", "wrong": "weight < 2_000"}
+{"file": "parcel", "right": "max(length, width, height) > 120", "wrong": "length > 120"}
+{"file": "parcel", "right": "+ item <= limit", "wrong": "+ item < limit"}
+{"file": "parcel", "right": "sum(boxes[-1])", "wrong": "len(boxes[-1])"}
+{"file": "parcel", "right": "weight > 30_000 or", "wrong": "weight >= 30_000 or"}
+{"file": "vouchers", "right": "enumerate(text, 1)", "wrong": "enumerate(text)"}
+{"file": "vouchers", "right": "code.strip().upper()", "wrong": "code.upper()"}
+{"file": "vouchers", "right": "code.strip().upper()", "wrong": "code.strip()"}
+{"file": "vouchers", "right": "min(count, len(customers))", "wrong": "count"}
+{"file": "vouchers", "right": "random.sample(customers, min(count, len(customers)))", "wrong": "random.choices(customers, k=min(count, len(customers)))"}
+{"file": "vouchers", "right": "range(length)", "wrong": "range(4)"}
+{"file": "opening", "right": "moment.hour < end", "wrong": "moment.hour <= end"}
+{"file": "opening", "right": "minute=0, second=0", "wrong": "second=0"}
+{"file": "opening", "right": "range(8)", "wrong": "range(1)"}
+{"file": "opening", "right": "5: (10, 14)", "wrong": "5: (9, 14)"}
+{"file": "opening", "right": "if is_open(moment):\n        return moment\n", "wrong": "if is_open(moment):\n        return moment.replace(minute=0)\n"}
+{"file": "opening", "right": "end - start for", "wrong": "end for"}
+{"file": "names", "right": "if place and part in", "wrong": "if part in"}
+{"file": "names", "right": "\"von\", \"van\", \"de\"", "wrong": "\"von\", \"van\""}
+{"file": "names", "right": "if part[0].isupper()", "wrong": "if part"}
+{"file": "names", "right": "len(text) <= limit", "wrong": "len(text) < limit"}
+{"file": "names", "right": "text[:limit - 3].rstrip()", "wrong": "text[:limit]"}
+{"file": "names", "right": "if not user or not sign", "wrong": "if not sign"}

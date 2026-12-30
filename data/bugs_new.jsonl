@@ -1,0 +1,12 @@
+{"file": "slots", "right": "hour - hour % 2", "wrong": "hour"}
+{"file": "slots", "right": "range(8, 20, 2)", "wrong": "range(8, 18, 2)"}
+{"file": "slots", "right": "booked.get(hour, 0) < vans", "wrong": "booked.get(hour, 0) <= vans"}
+{"file": "slots", "right": "if not free:\n        return None\n", "wrong": "if not free:\n        return 8\n"}
+{"file": "slots", "right": "(abs(hour - wish), hour)", "wrong": "(abs(hour - wish), -hour)"}
+{"file": "slots", "right": "{start + 2:02d}", "wrong": "{start + 2}"}
+{"file": "gifts", "right": "cards.get(code, 0) + cents", "wrong": "cents"}
+{"file": "gifts", "right": "    left = cards.get(code, 0)", "wrong": "    left = cards.get(code, price)"}
+{"file": "gifts", "right": "cards.pop(code, None)", "wrong": "cards[code] = 0"}
+{"file": "gifts", "right": "return price - used", "wrong": "return price - left"}
+{"file": "gifts", "right": "cents >= smallest", "wrong": "cents > smallest"}
+{"file": "gifts", "right": "    code = code.strip().upper()\n    cards[code]", "wrong": "    code = code.strip()\n    cards[code]"}

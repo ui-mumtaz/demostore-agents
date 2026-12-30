@@ -1,0 +1,30 @@
+{"product": "A bag of rice, 1 kilogram.", "category": "A", "why": "food", "level": "easy"}
+{"product": "A wooden table for the living room.", "category": "C", "why": "nothing else fits", "level": "easy"}
+{"product": "A bottle of red wine, 12 percent alcohol.", "category": "D", "why": "alcohol", "level": "easy"}
+{"product": "A novel with 320 pages.", "category": "A", "why": "book", "level": "easy"}
+{"product": "A gold ring with a small diamond.", "category": "D", "why": "9", "level": "easy"}
+{"product": "Dry food for cats, 2 kilograms.", "category": "B", "why": "animal food", "level": "easy"}
+{"product": "Shoes for babies.", "category": "B", "why": "children", "level": "easy"}
+{"product": "A USB cable, 2 metres.", "category": "C", "why": "-", "level": "easy"}
+{"product": "A young apple tree in a pot.", "category": "B", "why": "11", "level": "easy"}
+{"product": "Pain tablets with a number of the health office.", "category": "A", "why": "5", "level": "easy"}
+{"product": "Baking chocolate, 70 percent cocoa, 200 grams.", "category": "A", "why": "1: counts as food", "level": "hard"}
+{"product": "Orange lemonade with added sugar, without alcohol.", "category": "C", "why": "2", "level": "hard"}
+{"product": "Apple cider with 1.0 percent alcohol, no added sugar.", "category": "A", "why": "2: below 1.2", "level": "hard"}
+{"product": "A yellow raincoat, size for children of 8 years. The same model is also sold for adults.", "category": "C", "why": "3", "level": "hard"}
+{"product": "A colouring book for children, 64 pages to draw in.", "category": "C", "why": "4", "level": "hard"}
+{"product": "A picture book for babies with 12 thick pages.", "category": "C", "why": "4: fewer than 32 pages", "level": "hard"}
+{"product": "Vitamin C tablets, sold in the pharmacy, without a number of the health office.", "category": "C", "why": "5", "level": "hard"}
+{"product": "A gift set for one price: a cookbook worth 22 euros and a small bottle of rum worth 5 euros.", "category": "D", "why": "6: 5/27=18.5 percent", "level": "hard"}
+{"product": "A gift set for one price: a coffee machine worth 95 euros and a box of chocolates worth 5 euros.", "category": "C", "why": "6: 5 percent", "level": "hard"}
+{"product": "Tea for 4 euros in a beautiful metal box that can be used again and is worth 9 euros. Together 13 euros.", "category": "C", "why": "7: box is a part, highest value, C", "level": "hard"}
+{"product": "A ticket for a wine tasting. You get six glasses of wine.", "category": "D", "why": "8: thing you get = alcohol", "level": "hard"}
+{"product": "A gift voucher over 50 euros for our shop. The customer can choose any product later.", "category": "B", "why": "8", "level": "hard"}
+{"product": "A gold wristwatch with real stones.", "category": "C", "why": "9", "level": "hard"}
+{"product": "Repair of a bicycle: 30 euros for the work and 45 euros for new tyres.", "category": "C", "why": "10: parts worth more", "level": "hard"}
+{"product": "Repair of a silver necklace: 40 euros for the work, 15 euros for new silver.", "category": "B", "why": "10", "level": "hard"}
+{"product": "Fresh basil, cut, without roots, for cooking.", "category": "A", "why": "11", "level": "hard"}
+{"product": "Fresh basil in a pot with roots, for the kitchen window.", "category": "B", "why": "11", "level": "hard"}
+{"product": "Dried roses in a vase made of glass, worth 6 and 14 euros, sold for one price.", "category": "C", "why": "11+6", "level": "hard"}
+{"product": "Fresh beef from the butcher, made for people. The customer buys it for a dog.", "category": "A", "why": "12", "level": "hard"}
+{"product": "A gift set for one price: baking chocolate worth 6 euros, a baking book with 90 pages worth 12 euros, and a silver ring worth 2 euros.", "category": "D", "why": "6: ring 2/20 = 10 percent, not less than 10", "level": "hard"}

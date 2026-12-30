@@ -1,0 +1,198 @@
+{
+ "makes": {
+  "Halden Glas": [
+   "glass lid",
+   "glass jug"
+  ],
+  "Halden Glass": [
+   "lamp shade",
+   "mirror plate"
+  ],
+  "Brenner Metall": [
+   "steel bowl",
+   "metal frame"
+  ],
+  "Lumatek": [
+   "light ring",
+   "display"
+  ],
+  "Orsolo Plastics": [
+   "plastic handle",
+   "battery cover"
+  ],
+  "Vintra Motors": [
+   "small motor",
+   "fan wheel"
+  ],
+  "Kessel & Sohn": [
+   "heating plate",
+   "steam valve"
+  ],
+  "Polymeria": [
+   "rubber seal",
+   "rubber foot"
+  ],
+  "Tavola Textil": [
+   "cotton cover",
+   "carry strap"
+  ],
+  "Nordkabel": [
+   "power cable",
+   "charging cable"
+  ],
+  "Sensorik Blum": [
+   "heat sensor",
+   "touch sensor"
+  ],
+  "Accura Cells": [
+   "battery pack",
+   "button cell"
+  ]
+ },
+ "products": {
+  "Aro kettle": [
+   "glass jug",
+   "heating plate",
+   "power cable",
+   "heat sensor"
+  ],
+  "Bela pan": [
+   "glass lid",
+   "plastic handle"
+  ],
+  "Cino coffee machine": [
+   "glass jug",
+   "steam valve",
+   "heating plate",
+   "display"
+  ],
+  "Dara desk lamp": [
+   "lamp shade",
+   "light ring",
+   "metal frame"
+  ],
+  "Evo mixer": [
+   "steel bowl",
+   "small motor",
+   "power cable",
+   "rubber foot"
+  ],
+  "Fjord fan": [
+   "fan wheel",
+   "small motor",
+   "touch sensor"
+  ],
+  "Giro speaker": [
+   "battery pack",
+   "charging cable",
+   "carry strap"
+  ],
+  "Hanna bathroom mirror": [
+   "mirror plate",
+   "light ring",
+   "touch sensor"
+  ],
+  "Iva kitchen scale": [
+   "display",
+   "button cell",
+   "rubber foot"
+  ],
+  "Juno heating blanket": [
+   "cotton cover",
+   "heat sensor",
+   "power cable"
+  ],
+  "Kobo storage jar": [
+   "glass lid",
+   "rubber seal"
+  ],
+  "Lio night light": [
+   "lamp shade",
+   "battery cover",
+   "button cell"
+  ],
+  "Mono camping light": [
+   "light ring",
+   "battery pack",
+   "battery cover"
+  ],
+  "Nils laptop bag": [
+   "cotton cover",
+   "carry strap"
+  ]
+ },
+ "bought": {
+  "Mira Adler": [
+   "Hanna bathroom mirror",
+   "Bela pan"
+  ],
+  "Tom Berger": [
+   "Fjord fan",
+   "Aro kettle"
+  ],
+  "Lena Costa": [
+   "Cino coffee machine",
+   "Aro kettle"
+  ],
+  "Paul Dorn": [
+   "Fjord fan",
+   "Lio night light"
+  ],
+  "Sofia Engel": [
+   "Dara desk lamp",
+   "Juno heating blanket"
+  ],
+  "Ben Falk": [
+   "Aro kettle",
+   "Evo mixer"
+  ],
+  "Nora Gruber": [
+   "Juno heating blanket",
+   "Bela pan"
+  ],
+  "Emil Hart": [
+   "Nils laptop bag",
+   "Giro speaker"
+  ],
+  "Ida Iversen": [
+   "Dara desk lamp",
+   "Iva kitchen scale"
+  ],
+  "Jon Jansen": [
+   "Bela pan",
+   "Cino coffee machine"
+  ],
+  "Kaya Kurt": [
+   "Iva kitchen scale",
+   "Lio night light"
+  ],
+  "Leo Lang": [
+   "Kobo storage jar",
+   "Giro speaker"
+  ],
+  "Maja Moser": [
+   "Nils laptop bag",
+   "Cino coffee machine"
+  ],
+  "Nils Novak": [
+   "Fjord fan",
+   "Juno heating blanket"
+  ],
+  "Olga Ott": [
+   "Kobo storage jar",
+   "Fjord fan"
+  ],
+  "Piet Post": [
+   "Giro speaker",
+   "Kobo storage jar"
+  ],
+  "Rosa Rey": [
+   "Mono camping light",
+   "Iva kitchen scale"
+  ],
+  "Sam Stein": [
+   "Nils laptop bag",
+   "Cino coffee machine"
+  ]
+ }
+}

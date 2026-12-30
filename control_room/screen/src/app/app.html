@@ -1,0 +1,95 @@
+<header>
+  <h1>Agent Control Room</h1>
+  <nav>
+    <button [class.on]="page() === 'room'" (click)="page.set('room')">One email, eight agents</button>
+    <button [class.on]="page() === 'verdicts'" (click)="page.set('verdicts')">30 verdicts</button>
+  </nav>
+  <span class="server" [class.off]="room.offline()" role="status">
+    {{ room.offline() ? 'Server is not running' : room.state()?.live ? 'Live' : 'Saved answers, original speed' }}
+  </span>
+</header>
+
+@if (page() === 'verdicts') {
+  <app-verdicts />
+} @else if (room.state(); as state) {
+  <main class="room" [class.frozen]="room.offline()">
+    <section class="inbox" aria-label="Inbox">
+      <h2>Inbox</h2>
+      @for (mail of state.inbox; track mail.id) {
+        <button class="mail" [disabled]="room.offline()" (click)="send(mail.id)" [title]="mail.text">
+          <strong>{{ mail.subject }}</strong><small>{{ mail.from }}</small>
+        </button>
+      }
+    </section>
+
+    <section class="journey" aria-label="Journey of the email">
+      @if (case(); as one) {
+        <article class="letter">
+          <div><small>Case {{ one.id }} · {{ one.mail.from }}</small><span class="badge {{ one.state }}">{{ labels[one.state] }}</span></div>
+          <p>{{ one.mail.text }}</p>
+        </article>
+        <ol>
+          @for (step of one.steps; track step.name; let number = $index) {
+            <li class="{{ step.state }}">
+              <b class="dot">{{ number + 1 }}</b>
+              <div class="what">
+                <h3>{{ step.name }} <small>agent {{ step.agent }}</small></h3>
+                <p>{{ step.text || (step.state === 'skipped' ? 'Not needed' : step.state === 'running' ? 'Working …' : '') }}</p>
+              </div>
+              @if (step.state === 'done') {
+                <div class="price">
+                  <span>{{ step.calls ? step.calls + (step.calls === 1 ? ' call' : ' calls') : 'only code' }}</span>
+                  <span>{{ step.cost | currency: 'USD' : 'symbol' : '1.6-6' }}</span>
+                  <span>{{ step.seconds | number: '1.1-1' }} s</span>
+                </div>
+              }
+            </li>
+          }
+        </ol>
+        @if (one.reply) { <article class="reply"><small>Answer to the customer</small><p>{{ one.reply }}</p></article> }
+      } @else {
+        <p class="empty">Choose an email on the left.</p>
+      }
+    </section>
+
+    <aside>
+      <section class="manager" [class.active]="waiting().length">
+        <h2>Manager</h2>
+        @for (one of waiting(); track one.id) {
+          <div class="ask">
+            <button class="link" (click)="show(one.id)">Case {{ one.id }}: {{ one.mail.subject }}</button>
+            <p>{{ one.steps[5].text }}</p>
+            <button class="yes" [disabled]="room.offline()" (click)="room.decide(one.id, true)">Approve</button>
+            <button class="no" [disabled]="room.offline()" (click)="room.decide(one.id, false)">Refuse</button>
+          </div>
+        } @empty { <p class="empty">Nothing is waiting.</p> }
+        @if (room.note()) { <p class="hint" role="alert">{{ room.note() }}</p> }
+      </section>
+
+      <section>
+        <h2>Cash desk</h2>
+        @for (row of state.payments; track $index) {
+          <p class="row"><span>{{ row.order }}</span><strong>{{ row.cents / 100 | currency: 'EUR' }}</strong></p>
+        } @empty { <p class="empty">No payment yet.</p> }
+      </section>
+
+      <section>
+        <h2>This case</h2>
+        <p class="row"><span>Model calls</span><strong>{{ total().calls }}</strong></p>
+        <p class="row"><span>Cost</span><strong>{{ total().cost | currency: 'USD' : 'symbol' : '1.6-6' }}</strong></p>
+        <p class="row"><span>Time</span><strong>{{ total().seconds | number: '1.1-1' }} s</strong></p>
+      </section>
+
+      <section class="cases">
+        <h2>All cases</h2>
+        @for (one of state.cases; track one.id) {
+          <button class="mail" [class.on]="one.id === case()?.id" (click)="show(one.id)">
+            <strong>{{ one.id }}. {{ one.mail.subject }}</strong><span class="badge {{ one.state }}">{{ labels[one.state] }}</span>
+          </button>
+        }
+      </section>
+    </aside>
+  </main>
+} @else {
+  <p class="empty big">{{ room.offline() ? 'The server is not running. Start it with: uv run run.py room' : 'Loading …' }}</p>
+}

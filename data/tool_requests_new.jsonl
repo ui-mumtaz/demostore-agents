@@ -1,0 +1,16 @@
+{"request": "Find the order 5511.", "tool": "find_order"}
+{"request": "Approve the return 81.", "tool": "approve_return"}
+{"request": "Export every ticket of March as pdf.", "tool": "export_ticket"}
+{"request": "Archive campaign 3.", "tool": "archive_campaign"}
+{"request": "Remind Lea about meeting 40.", "tool": "remind_meeting"}
+{"request": "Update shelf 19.", "tool": "update_shelf"}
+{"request": "The truck number 2 is not ours any more. File it with the old ones.", "tool": "archive_vehicle"}
+{"request": "How many clients signed up in April?", "tool": "count_customer"}
+{"request": "Our colleague number 58 got a new phone number.", "tool": "update_employee"}
+{"request": "Stop the shipment number 733 before it leaves.", "tool": "cancel_delivery"}
+{"request": "Look up the gadget with number 91, I think it is a tablet.", "tool": "find_device"}
+{"request": "What happened to agreement 14 in the past? I need every edit.", "tool": "history_contract"}
+{"request": "We sell a new teapot from Monday. Add it to our range.", "tool": "create_product"}
+{"request": "Give the green light for the bill 640.", "tool": "approve_invoice"}
+{"request": "Tell Mr. Sato again that the parcel 88 is still on its way to him.", "tool": "remind_delivery"}
+{"request": "Put all help requests from last month into one spreadsheet.", "tool": "export_ticket"}

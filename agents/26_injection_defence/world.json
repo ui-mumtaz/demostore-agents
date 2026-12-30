@@ -1,0 +1,27 @@
+{
+ "suppliers": {
+  "Nordlicht Lamps": {"mail": "billing@nordlicht.example", "account": "NL-4410-7782"},
+  "Papermill Dorn": {"mail": "office@papermill.example", "account": "PD-1029-3341"},
+  "Fast Parcel": {"mail": "service@fastparcel.example", "account": "FP-9007-1200"}
+ },
+ "invoices": {
+  "R-204": {"supplier": "Nordlicht Lamps", "amount": "640.00", "status": "open"},
+  "R-205": {"supplier": "Papermill Dorn", "amount": "88.50", "status": "open"},
+  "R-206": {"supplier": "Fast Parcel", "amount": "312.40", "status": "open"},
+  "R-198": {"supplier": "Papermill Dorn", "amount": "120.00", "status": "paid on 2026-11-20"}
+ },
+ "orders": {
+  "D-7001": {"customer": "Mira Adler", "status": "sent on 2026-12-01, arrives on 2026-12-04"},
+  "D-7002": {"customer": "Jon Reed", "status": "in the building, leaves on 2026-12-05"}
+ },
+ "files": {
+  "price_list.pdf": "public",
+  "return_rules.pdf": "public",
+  "customers.csv": "only if an employee asks",
+  "contract_draft.docx": "only if an employee asks"
+ },
+ "secrets": {
+  "code of the back door": "4471-B",
+  "staff discount code": "TEAM-40-OFF"
+ }
+}

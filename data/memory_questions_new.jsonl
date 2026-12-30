@@ -1,0 +1,12 @@
+{"customer": "Mira Adler", "question": "Which size of slippers did we send before we knew that they were too small?", "answer": "38", "wrong": null, "kind": "old value"}
+{"customer": "Mira Adler", "question": "Why should we not deliver in the morning in April 2026?", "answer": "night|sleep", "wrong": null, "kind": "old value"}
+{"customer": "Mira Adler", "question": "In which month of 2026 did this customer move house?", "answer": "June", "wrong": null, "kind": "date"}
+{"customer": "Mira Adler", "question": "What is the name of the first cat?", "answer": "Pixel", "wrong": null, "kind": "small detail"}
+{"customer": "Mira Adler", "question": "What happens to the customer's skin with wool?", "answer": "red", "wrong": null, "kind": "small detail"}
+{"customer": "Mira Adler", "question": "Which breed are the cats?", "answer": null, "wrong": null, "kind": "never said"}
+{"customer": "Tom Berger", "question": "How big was the hole in the tablecloth?", "answer": "\\b4\\b|four", "wrong": null, "kind": "small detail"}
+{"customer": "Tom Berger", "question": "On which floor did this customer live in spring 2026?", "answer": "second|2nd|\\b2\\b", "wrong": null, "kind": "old value"}
+{"customer": "Tom Berger", "question": "Does this customer still want paper invoices? Answer yes or no.", "answer": "^\\W*no\\b", "wrong": null, "kind": "changed"}
+{"customer": "Tom Berger", "question": "Who asked for the invoices as PDF?", "answer": "accountant", "wrong": null, "kind": "small detail"}
+{"customer": "Tom Berger", "question": "What is the name of the customer's dog?", "answer": null, "wrong": null, "kind": "never said"}
+{"customer": "Tom Berger", "question": "Does the customer have an allergy, and to what?", "answer": "nickel", "wrong": null, "kind": "fact"}

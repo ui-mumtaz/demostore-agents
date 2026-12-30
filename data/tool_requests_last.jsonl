@@ -1,0 +1,14 @@
+{"request": "Find ticket 300.", "tool": "find_ticket"}
+{"request": "Cancel the coupon SUMMER.", "tool": "cancel_coupon"}
+{"request": "Our bakery partner moved to a new address. Change it, please.", "tool": "update_supplier"}
+{"request": "How many bills did we write in October?", "tool": "count_invoice"}
+{"request": "The advert for the spring sale can start. I give my okay.", "tool": "approve_campaign"}
+{"request": "A shopper left us stars and a comment on paper. Type it in.", "tool": "create_review"}
+{"request": "I must know who edited the staff file of number 12 in the past.", "tool": "history_employee"}
+{"request": "Ping the people who still have to come to gathering number 9.", "tool": "remind_meeting"}
+{"request": "Send me all our cars and vans as a table.", "tool": "export_vehicle"}
+{"request": "The storage hall 5 is closed for good. File it away.", "tool": "archive_warehouse"}
+{"request": "Pull up the paper with the signature of our landlord, number 21.", "tool": "find_contract"}
+{"request": "Somebody wants to send a jacket back. Open a case for that.", "tool": "create_return"}
+{"request": "Stop the money transfer 4410.", "tool": "cancel_payment"}
+{"request": "The rack number 8 got a new label, B12. Please note it.", "tool": "update_shelf"}

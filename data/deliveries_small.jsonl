@@ -1,0 +1,8 @@
+{"question": "How many deliveries are late?", "answer": "11"}
+{"question": "What is the total value of all late deliveries in euros?", "answer": "1445.48"}
+{"question": "How many late deliveries go to the region North?", "answer": "4"}
+{"question": "How many deliveries have not arrived, and are late?", "answer": "6"}
+{"question": "Name the 3 late deliveries with the highest value (the delivery numbers).", "answer": "P-7010, P-7034, P-7001"}
+{"question": "How many deliveries arrived exactly on the promised day?", "answer": "4"}
+{"question": "What is the average number of days from sending to arrival, for all deliveries that arrived? Two decimals.", "answer": "2.88"}
+{"question": "What is the total weight of all late deliveries in kilograms? Two decimals.", "answer": "37.62"}

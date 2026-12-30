@@ -1,0 +1,12 @@
+{"question": "Can my parcel go to Oslo, in Norway? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-09"]}
+{"question": "I am a club member since April, and my birthday is in August. Do I get the birthday voucher this year? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-25"]}
+{"question": "My used speaker from the Second Life shelf broke after 15 months. Will you repair it for free? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-13"]}
+{"question": "My toaster was repaired twice, and it has the same problem again. What do I get now?", "answer": "new|money", "pages": ["P-15"]}
+{"question": "It is Saturday, 15:00. Can I reach somebody on the phone? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-32"]}
+{"question": "I bought a gift card in March 2026. Until when is it valid? Give the date.", "answer": "(31 December|December 31|end of).{0,8}2029", "pages": ["P-21"]}
+{"question": "Can I pay a blender for 120 euros in three parts? Answer yes or no, with the reason.", "answer": "^\\W*no\\b", "pages": ["P-20"]}
+{"question": "My tracking has not moved for a full working week. What can I choose now?", "answer": "(?=.*refund)(?=.*(parcel|replacement|new))", "pages": ["P-11"]}
+{"question": "How do I get rid of my old hairdryer?", "answer": "store", "pages": ["P-37"]}
+{"question": "What music do you play in the stores?", "answer": null, "pages": []}
+{"question": "Do you deliver by bicycle in the city?", "answer": null, "pages": []}
+{"question": "How much do you pay the carrier for one parcel?", "answer": null, "pages": []}

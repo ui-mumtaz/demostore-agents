@@ -1,0 +1,228 @@
+{
+ "place": {
+  "Old Factory": {
+   "fixed": 1400,
+   "per_guest": 0,
+   "stars": 4,
+   "note": "big hall, 15 minutes by bus from the station",
+   "tags": [],
+   "seats": 150
+  },
+  "Harbour Hall": {
+   "fixed": 1900,
+   "per_guest": 2,
+   "stars": 5,
+   "note": "view of the water, next to the station",
+   "tags": [
+    "station"
+   ],
+   "seats": 120
+  },
+  "City Library": {
+   "fixed": 600,
+   "per_guest": 3,
+   "stars": 3,
+   "note": "quiet room, step-free, next to the station",
+   "tags": [
+    "station",
+    "step-free"
+   ],
+   "seats": 60
+  },
+  "Garden House": {
+   "fixed": 900,
+   "per_guest": 4,
+   "stars": 4,
+   "note": "with a garden, step-free",
+   "tags": [
+    "step-free",
+    "garden"
+   ],
+   "seats": 80
+  },
+  "Shop Floor": {
+   "fixed": 150,
+   "per_guest": 5,
+   "stars": 2,
+   "note": "our own store after closing time, step-free",
+   "tags": [
+    "step-free"
+   ],
+   "seats": 70
+  }
+ },
+ "food": {
+  "Green Kitchen": {
+   "fixed": 200,
+   "per_guest": 24,
+   "stars": 4,
+   "note": "vegetarian buffet",
+   "tags": [
+    "vegetarian"
+   ]
+  },
+  "Grill Team": {
+   "fixed": 350,
+   "per_guest": 19,
+   "stars": 4,
+   "note": "meat and salads",
+   "tags": []
+  },
+  "Street Tacos": {
+   "fixed": 500,
+   "per_guest": 14,
+   "stars": 3,
+   "note": "food truck, with vegetarian tacos",
+   "tags": [
+    "vegetarian"
+   ]
+  },
+  "Snack Box": {
+   "fixed": 50,
+   "per_guest": 11,
+   "stars": 1,
+   "note": "cold snacks in a box, vegetarian on request",
+   "tags": [
+    "vegetarian"
+   ]
+  },
+  "Chef Table": {
+   "fixed": 400,
+   "per_guest": 38,
+   "stars": 5,
+   "note": "three courses, also vegetarian",
+   "tags": [
+    "vegetarian"
+   ]
+  }
+ },
+ "music": {
+  "Jazz Trio": {
+   "fixed": 1100,
+   "per_guest": 0,
+   "stars": 5,
+   "note": "live music, quiet enough to talk",
+   "tags": [
+    "live"
+   ]
+  },
+  "Party Band": {
+   "fixed": 1500,
+   "per_guest": 0,
+   "stars": 5,
+   "note": "live music for dancing",
+   "tags": [
+    "live"
+   ]
+  },
+  "DJ Nova": {
+   "fixed": 600,
+   "per_guest": 0,
+   "stars": 4,
+   "note": "music for dancing",
+   "tags": []
+  },
+  "Student Duo": {
+   "fixed": 380,
+   "per_guest": 0,
+   "stars": 3,
+   "note": "live guitar and voice",
+   "tags": [
+    "live"
+   ]
+  },
+  "Playlist": {
+   "fixed": 40,
+   "per_guest": 0,
+   "stars": 1,
+   "note": "our own speakers",
+   "tags": []
+  }
+ },
+ "photos": {
+  "Studio Pro": {
+   "fixed": 950,
+   "per_guest": 0,
+   "stars": 5,
+   "note": "one photographer, pictures the next morning",
+   "tags": [
+    "next day"
+   ]
+  },
+  "Photo Booth": {
+   "fixed": 450,
+   "per_guest": 2,
+   "stars": 4,
+   "note": "guests take their own pictures",
+   "tags": []
+  },
+  "Young Photographer": {
+   "fixed": 320,
+   "per_guest": 0,
+   "stars": 3,
+   "note": "pictures after one week",
+   "tags": []
+  },
+  "Two Cameras": {
+   "fixed": 700,
+   "per_guest": 0,
+   "stars": 4,
+   "note": "photos and a short film",
+   "tags": [
+    "film"
+   ]
+  },
+  "Phone Team": {
+   "fixed": 60,
+   "per_guest": 0,
+   "stars": 1,
+   "note": "our colleagues with their phones, pictures the next morning",
+   "tags": [
+    "next day"
+   ]
+  }
+ },
+ "gifts": {
+  "Gift Bag": {
+   "fixed": 100,
+   "per_guest": 12,
+   "stars": 5,
+   "note": "bag with three small products",
+   "tags": []
+  },
+  "Mug": {
+   "fixed": 80,
+   "per_guest": 6,
+   "stars": 3,
+   "note": "mug with a logo, no plastic",
+   "tags": [
+    "no plastic"
+   ]
+  },
+  "Plant": {
+   "fixed": 60,
+   "per_guest": 8,
+   "stars": 4,
+   "note": "small plant in a clay pot, no plastic",
+   "tags": [
+    "no plastic"
+   ]
+  },
+  "Voucher": {
+   "fixed": 0,
+   "per_guest": 10,
+   "stars": 3,
+   "note": "voucher of 10 euros, no plastic",
+   "tags": [
+    "no plastic"
+   ]
+  },
+  "Sticker": {
+   "fixed": 90,
+   "per_guest": 1,
+   "stars": 1,
+   "note": "a set of stickers",
+   "tags": []
+  }
+ }
+}
