@@ -37,3 +37,8 @@ The Control Room screen needs Node.js once: `cd control_room/screen`, `npm insta
   Code, data and examples here are our own.
 - One exception: `agents/30_scheduled_watch/notices.jsonl` is a shortened copy of notices from the
   [GitHub Advisory Database](https://github.com/github/advisory-database), licence CC-BY 4.0, read on 30 December 2026.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE): you may use, change and share it, if you keep the licence text.
+The notices in `agents/30_scheduled_watch/notices.jsonl` are not ours and stay under CC-BY 4.0.
